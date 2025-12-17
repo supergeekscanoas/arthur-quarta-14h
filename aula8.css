@@ -1,0 +1,11 @@
+div{
+    text-align: center;
+    width: fit-content;
+    box-shadow: inset;
+    padding: 50px;
+    background-color: aqua;
+    cursor: wait;
+    opacity: 12;
+    user-select: none;
+    border: 10px solid red;
+}

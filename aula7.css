@@ -1,0 +1,23 @@
+/*
+SELETOR(quem eu quero estilizar)
+ATRIBUTO(o que eu quero estilizar)
+VALOR(como eu quero esatilizar)
+*/
+p{
+    color: darkgoldenrod;
+    font-family: 'Wingdings';
+}
+h1{
+    color: darkmagenta;
+    font-size: xx-large;
+    font-family: fantasy;
+    background-color: aqua;
+}
+
+img{
+    height: 100px;
+    width: 1000px;
+}
+body{
+    background-color: black;
+}

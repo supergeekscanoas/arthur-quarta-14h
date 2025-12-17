@@ -1,0 +1,35 @@
+div{
+color: red;
+background-color: black;
+padding: 50px;
+width: 50%;
+transition: 0.5s;
+}
+body{
+background-color: darkslategray;
+
+}
+.a{
+
+color: goldenrod;
+
+}
+
+.b{
+
+text-align: center;
+background-image: url(https://ninhao.com.br/wp-content/uploads/2023/03/tea.jpg);
+background-size: cover;
+background-position: center;
+
+}
+.c{
+
+
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+}
+div:hover{
+border: 3px solid red;
+width: 60%;
+}
+

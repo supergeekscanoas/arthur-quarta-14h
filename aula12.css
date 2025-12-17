@@ -1,0 +1,26 @@
+nav{
+    background-color: blueviolet;
+    align-items: center;
+    gap: 15px;
+    display: flex;
+}
+
+nav img{
+
+    height: 50px;
+}
+
+nav a{
+    padding: 8px;
+    text-decoration: none;
+    color: black;
+    size: 100px;
+    border-radius: 100px;
+    background-color: rgba(103, 103, 209, 0.808);
+    transition: o.5s;
+}
+
+nav a:hover{
+    size: 50px;
+    padding: 8px 20px;
+}
