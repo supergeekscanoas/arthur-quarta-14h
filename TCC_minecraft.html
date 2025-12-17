@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="TCC_minecraft.css">
+</head>
+<body>
+    <h1>criando mobs caseiros!!!:</h1>
+    <h3>spawn:</h3>
+    <div>primeiro, pegue um bloco de comando(azul, incondicional, precisa de redstone)</div>
+    <div>escreva:</div>
+    <div>/execute at @n[type=minecraft:skeleton,y=50..50.999] run summon minecraft:bogged ~ ~ ~ {CustomName:"goblin",Count:1b}</div>
+    <div>usaremos um bogged como exemplo, para criar um mob chamado goblin. ele aparecerá na camada 50.</div>
+    <div>use outro bloco de comando(verde, condicional, sempre ativo.)</div>
+    <div>escreva:</div>
+    <div>/kill @n[type=minecraft:skeleton,y=50..50.999]</div>
+    <div>isso matará o mob original, para não aparecer mais goblins.</div>
+    <h3>customizando equipamento:</h3>
+    <div>use um bloco de comando verde, com as configurações do anterior.</div>
+    <div>escreva:</div>
+    <div>/item replace entity @e[name=goblin] main.hand minecraft:copper_axe</div>
+    <div>isto dará um mkachado de cobre ao mob.</div>
+    <div>use um bloco de comando verde(config. acima) para cada item ou arma.</div>
+    <img src="minecraft.jpg" alt="">
+    
+    <h1>MOBS PRONTOS!!:</h1>
+    <h3>dragão do overworld:</h3>
+    <h4>azul, redstone, incondicional:</h4>
+    <div>/execute at @n[type=minecraft:witch,y=70..70.999] run summon minecraft:ender_dragon ~ ~ ~ {CustomName:"dragão",Count:1b}</div>
+    <h4>verde, condicional, sempre ativo</h4>
+    <div>/kill @e[type=minecraft:witch,y=70..70.999]</div>
+    <h4>verde, condicional, sempre ativo</h4>
+    <div>/item replace entity @e[name=dragão] main.hand minecraft:ender_dragon_spawn_egg</div>
+    <h4>explicação:</h4>
+    <div>este mob vai aparecer na camada 70, e será muito raro!!</div>
+    <div>ele dropa um spawn egg dele mesmo.</div>
+    <h3>toadlin:</h3>
+    <h4>azul, incondicional, redstone</h4>
+    <div>/execute at @n[type=squid,y=50..50.999] run summon minecraft:bogged ~ ~ ~ {CustomName:"toadlin",Count:1b}</div>
+    <h4>verde, condicional, sempre ativo</h4>
+    <div>/item replace entity @[name=toadlin] head.slot minecraft:creeper_head</div>
+    <a href="TCC_main.html"><h1>main page</h1></a>
+</html>

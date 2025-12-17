@@ -1,0 +1,17 @@
+h1{
+    background-color: cornflowerblue;
+    color: darkgreen;
+}
+img{
+    size: 50px;
+    padding: 5px;
+}
+nav{
+    align-items: center;
+}
+body{
+    background-color: burlywood;
+}
+.ptt{
+    height: 200px;
+}

@@ -1,0 +1,14 @@
+body{
+    background-color: burlywood;
+}
+h1{
+    font-family: 'Franklin Gothic Medium';
+    color: darkolivegreen;
+    background-color: cornflowerblue;
+}
+div{
+    color: darkolivegreen;
+}
+img{
+    height: 200px;
+}
